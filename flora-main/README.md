@@ -14,3 +14,4 @@ A flower you hold with your hand. It runs in the browser and uses your webcam to
 Then open http://localhost:8000 and allow the camera. You need an internet connection.
 
 Press S if your hands are swapped, D to see gesture values.
+Make more browsers animations games.
